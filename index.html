@@ -104,7 +104,6 @@ html::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;ba
 .bgfx{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
 .bgfx i{position:absolute;bottom:-90px;border-radius:50%;background:var(--logo) center/cover;opacity:0;animation:floatup linear infinite;will-change:transform}
 @keyframes floatup{0%{transform:translate3d(0,0,0) rotate(0);opacity:0}10%{opacity:.4}90%{opacity:.4}100%{transform:translate3d(var(--dx),-115vh,0) rotate(var(--rot));opacity:0}}
-@media (prefers-reduced-motion:reduce){.bgfx i{animation:none;opacity:.18;bottom:auto;top:20%}}
 .contact{display:flex;flex-direction:column;gap:12px}
 .ct{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:700}
 .ct svg{flex:none;color:var(--deep)}
